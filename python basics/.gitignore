@@ -8,3 +8,5 @@ venv/
 .DS_Store
 .idea/
 .vscode/
+day_09_rag_with_langchain/my_chroma_db/
+/my_chroma_db/
